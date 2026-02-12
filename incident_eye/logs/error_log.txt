@@ -1,0 +1,132 @@
+[11-Feb-2026 14:18:27 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:27 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:27 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:27 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:28 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:28 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:28 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:28 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:30 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:30 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:30 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:30 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:31 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:31 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:31 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:31 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:31 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:31 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:31 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:31 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:32 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:32 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:32 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:32 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:33 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:33 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:33 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:33 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:36 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:36 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:36 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:36 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:36 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:36 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:36 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:36 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:37 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:38 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:39 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:40 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:40 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:40 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:40 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:40 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:40 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:40 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:40 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:42 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:42 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:18:42 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:18:42 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:29:10 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:29:10 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:29:10 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:29:10 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:29:24 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:29:24 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:29:24 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:29:24 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:29:29 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:29:29 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:29:29 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:29:29 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:41:16 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:41:16 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:41:16 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:41:16 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:41:29 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:41:29 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:41:29 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:41:29 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:50:40 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:50:40 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:50:40 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:50:40 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:50:41 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:50:41 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:50:41 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:50:41 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:50:56 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:50:56 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:50:56 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:50:56 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:51:01 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:51:01 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:51:01 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:51:01 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:51:06 Europe/Berlin] PHP Warning:  Undefined array key "by_priority" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:51:06 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 156
+[11-Feb-2026 14:51:06 Europe/Berlin] PHP Warning:  Undefined array key "by_type" in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
+[11-Feb-2026 14:51:06 Europe/Berlin] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\incident_eye\pages\dashboard.php on line 169
